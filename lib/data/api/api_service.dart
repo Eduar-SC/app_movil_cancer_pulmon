@@ -5,7 +5,7 @@ class ApiService {
   // ⚠️ IMPORTANTE:
   // - Si usas Flutter Web → usa tu IP local (ej. 192.168.x.x)
   // - Si usas emulador Android → usa 10.0.2.2
-  static const String baseUrl = "http://192.168.18.16:5000/api";
+  static const String baseUrl = "http://10.164.214.231:5000/api";
 
   // 🧱 Registro de usuario
   static Future<Map<String, dynamic>> registerUser({
